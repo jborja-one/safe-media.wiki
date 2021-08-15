@@ -1,7 +1,7 @@
 Welcome to the Safe Media wiki!
 A platform intended for social transfer, share and deliver sensitive information and media in a private, secure and hassle free.
 
-## [Technologies](https://github.com/TheGuilbotine/TableTalk/wiki/Technologies)
+## [Technologies](https://github.com/jborja-one/safe-media/wiki/Technologies)
 An in depth list of technologies used to build this platform.
 
 ## [MVP Feature List](https://github.com/jborja-one/safe-media/wiki/MVP-Feature-List)
