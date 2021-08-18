@@ -1,5 +1,3 @@
-# API-Routes
-
 This app uses the following API routes to dynamically update our platform to create a modern feeling experience for our users.
 
 ## Group
