@@ -34,6 +34,16 @@
 | updated_at      | timestamp  | not null     |
 * group_id references Groups 
 
+# Media
+|   Column Name   | Data Type  |   Details    |
+|:---------------:|:----------:|:------------:|
+| id              | integer    | not null, PK |
+| item_name       | string     | not null     |
+| album_id        | Integer    | not null     |
+| created_at      | timestamp  | not null     |
+| updated_at      | timestamp  | not null     |
+* album_id references Albums 
+
 # Comments
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
