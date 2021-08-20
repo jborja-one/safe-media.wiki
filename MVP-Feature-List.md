@@ -1,4 +1,4 @@
-Minimal Viable Product Feature List
+# Minimal Viable Product Feature List
 
 ## Create User, User Log in, User Log out, Guest Demo Login, 
 1. **Users** can: 
@@ -9,14 +9,13 @@ Minimal Viable Product Feature List
 3. **Logged out Users** are: 
     * directed to the home page.
   
-## Albums CRUD and Search(by album name)
-1. **Users** can:
-    * search Albums // Bonus
-    * create, update, delete Albums
+## Groups CRUD 
+1. **Logged in Users** can:
+    * create, view, update, delete Groups
 
-3. **Logged out User** will be:
-   * redirected to `/home`
-
+## Albums CRUD 
+1. **Logged in Users** can:
+    * create, view, update, delete Albums
 
 ## Media CRUD
 1. **Logged in Users** can:
