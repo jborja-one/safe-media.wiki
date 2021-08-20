@@ -1,3 +1,5 @@
+## User Authentication
+
 ### User Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -27,6 +29,10 @@
     * I can log out of my account and be redirected to the homepage.
       * So that I can easily log out to keep my information secure.
 
+***
+
+## Groups
+
 ### Viewing Groups
 
 * As a logged-in user, I want to be able to view my active groups on my profile.
@@ -46,6 +52,9 @@
   * When I'm on the `/user/:id/groups/:id` page:
     * I can click "Delete" to permanently delete a group upon confirmation.
 
+***
+
+## Albums
 
 ### Viewing Albums
 
@@ -65,6 +74,8 @@
 * As a logged-in business, I want to be able to delete a album.
   * When I'm on the `/user/groups/:id/albums/:id` page:
     * I can click "Delete" to permanently delete an album upon confirmation.
+
+***
 
 ## Comments
 
