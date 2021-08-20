@@ -11,7 +11,7 @@ Minimal Viable Product Feature List
   
 ## Albums CRUD and Search(by album name)
 1. **Users** can:
-    * search Albums
+    * search Albums // Bonus
     * create, update, delete Albums
 
 3. **Logged out User** will be:
