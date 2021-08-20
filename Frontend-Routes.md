@@ -4,17 +4,19 @@
 
 This page shows sign-up and login possibilities. It also shows information about the application, reviews from our users, and will allow for a modal with a login and signup form form.
 
+***
+
 ## `/user/:id`
 
 ### User profile page
 
-This page will show a user profile page, where users will see their active groups and albums, with the option to create, update or delete their albums.
+This page will show a user profile page, where users will see their active groups, with the option to create, update or delete their groups.
 
-* `GET /albums/`
-* `POST /albums`
-* `PUT /albums/:id`
-* `DELETE /albums/:id`
+* `GET /user/:id/`
+* `POST /user/:id/`
  
+***
+
 ## `/albums/:id`
 
 ### Album page
@@ -22,8 +24,8 @@ This page will show a user profile page, where users will see their active group
 This page will show an individual album page. Users will be able to see all items stored in the album, also they will be able to see who has access to this album, being able to change the authorization access, as well as add, delete items in the album.
 
 * `GET /albums/:id/media`
-* `POST /albums/:id/media`
-* `DELETE /albums/:id`
+* `POST /albums/:id/media/:id`
+* `DELETE /albums/:id/media/:id`
 
 
 
