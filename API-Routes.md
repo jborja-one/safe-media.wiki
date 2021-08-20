@@ -1,6 +1,6 @@
 This app uses the following API routes to dynamically update our platform to create a modern feeling experience for our users.
 
-## Group
+## Groups
 
 * A logged-in user may Create, Update or Delete a Group, removing or updating it on/from their main group page without causing a refresh/redirect and upon confirmation.
 
