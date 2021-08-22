@@ -15,7 +15,7 @@
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
 | group_cetegory  | string     | not null     |
-| group_name      | string     | not null     |
+| group_title     | string     | not null     |
 | icon_img        | text       | nullable     |
 | user_id         | integer    | not null     |
 | created_at      | timestamp  | not null     |
