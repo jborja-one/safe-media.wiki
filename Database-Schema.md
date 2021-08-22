@@ -27,7 +27,7 @@
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
 | album_category  | string     | not null     |
-| album_name      | string     | not null     |
+| album_title     | string     | not null     |
 | icon_img        | text       | nullable     |
 | group_id        | Integer    | not null     |
 | created_at      | timestamp  | not null     |
