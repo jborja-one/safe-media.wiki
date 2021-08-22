@@ -52,7 +52,7 @@
 | created_at      | timestamp  | not null     |
 | updated_at      | timestamp  | not null     | 
 
-# Media
+# Media Items
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
