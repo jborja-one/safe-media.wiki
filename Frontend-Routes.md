@@ -17,7 +17,7 @@ This page will show a user profile page, where users will see their active group
  
 ***
 
-## `/albums/:id`
+## `/groups/:id`
 
 ### Group page
 
