@@ -19,13 +19,26 @@ This page will show a user profile page, where users will see their active group
 
 ## `/albums/:id`
 
+### Group page
+
+This page will show an individual group page. Users will be able to see all albums stored in the group.
+
+* `GET /groups/:id`
+* `POST /groups/:id`
+* `DELETE /groups/:id`
+* `PUT /groups/:id`
+
+***
+
+## `/albums/:id`
+
 ### Album page
 
 This page will show an individual album page. Users will be able to see all items stored in the album, also they will be able to see who has access to this album, being able to change the authorization access, as well as add, delete items in the album.
 
-* `GET /albums/:id/media`
-* `POST /albums/:id/media/:id`
-* `DELETE /albums/:id/media/:id`
+* `GET /albums/:id/`
+* `POST /albums/:id/`
+* `DELETE /albums/:id/`
 
 
 
