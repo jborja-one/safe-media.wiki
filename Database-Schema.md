@@ -14,7 +14,7 @@
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
-| group_cetegory  | string     | not null     |
+| group_category  | string     | not null     |
 | group_title     | string     | not null     |
 | group_icon_id   | text       | nullable     |
 | user_id         | integer    | not null     |
