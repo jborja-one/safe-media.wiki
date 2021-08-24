@@ -25,7 +25,9 @@ An in depth list of full CRUD features that make up Safe Media.
 An in depth list of technologies used to build this platform.
 
 ## [User Stories](https://github.com/jborja-one/safe-media/wiki/User-Stories)
-An in depth user experience and expectations list while interacting with Safe Media
+An in depth user experience and expectations list while interacting with Safe Media.
 
+## [Wire Frame](https://github.com/jborja-one/safe-media/wiki/Wire-Frame)
+An in depth look at the initial structure frame of the project.
 
 
