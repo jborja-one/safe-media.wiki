@@ -1,0 +1,8 @@
+## Initial Frame
+
+- This image represents the initial state of our structure. However this will be updated in case there are some changes.
+</br>
+
+<p align='center'>
+    <img src='https://safemedia-capstone.s3.us-east-2.amazonaws.com/Public/wireframe.png?response-content-disposition=inline&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMSJIMEYCIQDL08Ui%2Bw%2B5iqAUf%2F965XnUHsqL0vvxWBjto%2BQsH%2F3tsQIhAMZwjMqLW%2BKzjTedgLEPwzOe%2By0B2%2BKwHbyNJqYIeoTuKtACCDEQABoMNjQzNzY1OTYxODY4IgxOHsZoiLvvD%2BiBayoqrQIYKYKDmySko1hksrd9%2Fjw8BGIQmR7j%2FdclszqwQjpmc0nWHH%2BNfyfylARHKI%2FZ5h7Pl2QwxYJg5mb6uYFnkYEy%2FJIGskKwteIs5Lbn1s3bEEAcOSSVo1rR7lwZozA3MXj%2Fx324hI9mvn5aiIqGg%2BYRJAH1xuuTTDpGK6stzf8qx2oRn3bQkdEYM0xmmqaxDlySfA6sFXBQGbQUF8hG3RIgqK%2B4R30K3UEGo2EOABgXqbZRkg85cRMLQ1um5%2FSGHnV0Gnp0w06yKu0Xa0gBhVe%2BdGpxSMMNGlc0ckJEtCe4hun6Yb09KaW8k6xrkCrVVANAPG3xp36DToQM9a396uFhk0K07VlyBRRXJAYGf544S4r2TaTF5%2FOvxGJ4zbuUXYrRsFf7jMSe65pCkUgBMOaqlIkGOrQCTveuWA0Lckx%2FNcH5o4Ozgv1XRF8R85BhJrmUW%2Bb68AIwrQoPZgbAmoVeroE2r5ORcUt0KcYsCd2tC%2F8heSupM46NW3omlBQo8FyyF8CynomJ7YxzUJiTafPNm9axbzuZi2SL%2BH02j%2BylVzQY8XIF%2FMazg6GDa5UO3AsZ6%2Bt22PUU3XogNer47r2ACTvD%2BLMOKwhJrSlDzOEtMI6vL29v6uWZL2ICxMWzGWnhWG9ehtuXemC56Ek%2Ba8TdUm2AtpLxFBnYp7iS4gEMi7va3L%2BCogW9CeICBSmlb2oE8NGru5jPkPWgNyXfL%2Fm50bsAcbY9oX60RVmL61ZaL6yUjS0iDd5dbbfozoF%2FRHJN5p56xwA88FBFm%2FQvZQMxRNXXFAS%2B7Gxf0ohsdXnVz9E0L9uM94aAYMg%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20210824T155155Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAZLY3RASGO3HX4UU5%2F20210824%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Signature=0c5d7f7cb6351db0adc5ac14be381033f38f50d33b6a29e78ecca6fe936c0b1c' width='600px'>
+</p>
