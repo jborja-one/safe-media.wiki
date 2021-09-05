@@ -40,12 +40,6 @@
     * I can view my active groups.
       * So that I can manage and/or create new groups.
 
-### Updating Groups
-
-* As a logged-in user, I want to be able to edit my group's information.
-  * When I'm on the `/user/:id/groups/:id` page:
-    * I can click "Edit" to make permanent changes to my group's information.
-
 ### Deleting Groups
 
 * As a logged-in business, I want to be able to delete a group.
@@ -63,12 +57,6 @@
     * I can view my active albums.
       * So that I can add, delete or create new media items.
 
-### Updating Album
-
-* As a logged-in user, I want to be able to edit my group's information.
-  * When I'm on the `/user/groups/:id/albums/:id` page:
-    * I can click "Edit" to make permanent changes to my album's information.
-
 ### Deleting Album
 
 * As a logged-in business, I want to be able to delete a album.
@@ -77,7 +65,7 @@
 
 ***
 
-## Comments
+## Comments (coming soon...)
 
 ### Viewing Comments
 
