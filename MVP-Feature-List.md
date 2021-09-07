@@ -20,5 +20,5 @@
 ## Media CRUD
 1. **Logged in Users** can:
     * Add, delete media of each media item.
-    * A logged in user will be able to add authorized users to view the Album by sending an email to the Invitee.
+    * A logged in user will be able to add authorized users to view the Album by sending an email to the Invitee (coming soon...).
 
