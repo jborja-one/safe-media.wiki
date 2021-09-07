@@ -11,14 +11,14 @@
   
 ## Groups CRUD 
 1. **Logged in Users** can:
-    * create, view, update, delete Groups
+    * create, view, delete Groups
 
 ## Albums CRUD 
 1. **Logged in Users** can:
-    * create, view, update, delete Albums
+    * create, view, delete Albums
 
 ## Media CRUD
 1. **Logged in Users** can:
-    * Add, delete media, as well as updating the name of each media item.
+    * Add, delete media of each media item.
     * A logged in user will be able to add authorized users to view the Album by sending an email to the Invitee.
 
